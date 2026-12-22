@@ -1,1 +1,2 @@
 # Offline-Attendance-Management-System
+Developed an Offline Attendance Management System for rural schools using Python and OpenCV. The system registers students with their name and USN, recognizes faces through a camera, and automatically marks attendance. It generates daily attendance records in Excel, reducing manual effort and minimizing proxy attendance without requiring internet connectivity.
